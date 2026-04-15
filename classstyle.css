@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
+
+.hero {
+  width: 100%px;
+  height: 100px;
+  background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZRssSN0V-Yv3i6VjQWG8RKTC7fP9CwrjRXg&s') center/cover;
+}
+
+.container {
+  padding: 15px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.like {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    height: 350px;
+  }
+}
